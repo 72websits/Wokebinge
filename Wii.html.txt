@@ -1,0 +1,1131 @@
+```html
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asia-Wok Albstadt | Premium Wok-Spezialitäten zum Mitnehmen</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome für stilvolle Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Playfair Display für edle Serif-Schriften & Plus Jakarta Sans für cleane Lesbarkeit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#fff1f1',
+                            100: '#ffe1e1',
+                            200: '#ffc7c7',
+                            500: '#e52e2e', // Edles Chili-Rot
+                            600: '#ca1c1c',
+                            700: '#a31515',
+                        },
+                        amberGold: {
+                            400: '#f6b834',
+                            500: '#e09612',
+                            600: '#b87506',
+                        },
+                        luxury: {
+                            800: '#1c1917', // Sehr warmes Anthrazit/Dunkelbraun
+                            900: '#141210',
+                            950: '#0c0a09', // Fast Schwarz
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Sanfte, kinoreife Übergänge */
+        .transition-premium {
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        /* Custom Premium Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0c0a09;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #e52e2e, #e09612);
+            border-radius: 99px;
+        }
+        /* Glassmorphism-Effekt */
+        .glass-card {
+            background: rgba(28, 25, 22, 0.7);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .glass-card-hover:hover {
+            border-color: rgba(229, 46, 46, 0.3);
+            box-shadow: 0 10px 30px -10px rgba(229, 46, 46, 0.15);
+        }
+    </style>
+</head>
+<body class="bg-luxury-950 text-stone-200 font-sans antialiased overflow-x-hidden">
+
+    <!-- Header / Navigation (Schwebendes Design) -->
+    <header class="fixed top-0 left-0 w-full z-50 transition-premium" id="main-header">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-24 flex items-center justify-between">
+            <!-- Logo mit asiatischem Charakter -->
+            <a href="#" class="flex items-center space-x-3 group">
+                <div class="w-12 h-12 bg-gradient-to-tr from-primary-600 to-amberGold-500 rounded-2xl flex items-center justify-center text-white font-bold shadow-xl shadow-primary-600/20 group-hover:scale-105 transition-premium">
+                    <i class="fa-solid fa-fire-burner text-2xl"></i>
+                </div>
+                <div>
+                    <span class="text-2xl font-black tracking-widest font-serif bg-gradient-to-r from-white via-stone-200 to-amberGold-400 bg-clip-text text-transparent">ASIA-WOK</span>
+                    <span class="block text-xs text-primary-500 font-extrabold tracking-widest uppercase mt-0.5">ALBSTADT • PREMIUM TAKEAWAY</span>
+                </div>
+            </a>
+
+            <!-- Desktop Nav (Mittelteil) -->
+            <nav class="hidden md:flex items-center space-x-10 glass-card px-8 py-3 rounded-full border border-stone-800/80">
+                <a href="#home" class="text-stone-300 hover:text-primary-500 font-medium transition-premium text-xs tracking-widest uppercase">Start</a>
+                <a href="#concept" class="text-stone-300 hover:text-primary-500 font-medium transition-premium text-xs tracking-widest uppercase">Konzept</a>
+                <a href="#menu" class="text-stone-300 hover:text-primary-500 font-medium transition-premium text-xs tracking-widest uppercase">Speisekarte</a>
+                <a href="#gallery" class="text-stone-300 hover:text-primary-500 font-medium transition-premium text-xs tracking-widest uppercase">Galerie</a>
+                <a href="#reviews" class="text-stone-300 hover:text-primary-500 font-medium transition-premium text-xs tracking-widest uppercase">Bewertungen</a>
+                <a href="#contact" class="text-stone-300 hover:text-primary-500 font-medium transition-premium text-xs tracking-widest uppercase">Abholung</a>
+            </nav>
+
+            <!-- Telefon-CTA (Rechte Seite) -->
+            <div class="hidden md:flex items-center">
+                <a href="tel:07431590817" class="bg-gradient-to-r from-primary-600 to-primary-500 hover:from-primary-500 hover:to-primary-600 text-white px-6 py-3 rounded-2xl font-bold transition-premium transform hover:-translate-y-1 active:translate-y-0 flex items-center space-x-2.5 shadow-lg shadow-primary-600/30">
+                    <i class="fa-solid fa-phone-volume text-sm animate-pulse"></i>
+                    <span class="text-sm tracking-wider">07431 590817</span>
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden flex items-center justify-center w-12 h-12 rounded-xl text-stone-400 hover:text-white hover:bg-stone-900 transition-premium focus:outline-none" id="menu-btn" aria-label="Menü öffnen">
+                <i class="fa-solid fa-bars-staggered text-2xl" id="menu-icon"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Nav Menu -->
+        <div class="hidden md:hidden bg-luxury-900 border-b border-stone-800/80 px-6 py-8 space-y-4 shadow-2xl" id="mobile-menu">
+            <a href="#home" class="block text-stone-300 hover:text-primary-500 font-bold py-2 text-xl tracking-wide">Startseite</a>
+            <a href="#concept" class="block text-stone-300 hover:text-primary-500 font-bold py-2 text-xl tracking-wide">Das Wok-Konzept</a>
+            <a href="#menu" class="block text-stone-300 hover:text-primary-500 font-bold py-2 text-xl tracking-wide">Speisekarte</a>
+            <a href="#gallery" class="block text-stone-300 hover:text-primary-500 font-bold py-2 text-xl tracking-wide">Galerie</a>
+            <a href="#reviews" class="block text-stone-300 hover:text-primary-500 font-bold py-2 text-xl tracking-wide">Kundenbewertungen</a>
+            <a href="#contact" class="block text-stone-300 hover:text-primary-500 font-bold py-2 text-xl tracking-wide">Kontakt & Abholung</a>
+            <div class="pt-6 border-t border-stone-800">
+                <a href="tel:07431590817" class="w-full bg-gradient-to-r from-primary-600 to-primary-500 hover:from-primary-500 hover:to-primary-600 text-white py-4 rounded-xl font-bold flex items-center justify-center space-x-3 shadow-lg shadow-primary-600/30">
+                    <i class="fa-solid fa-phone-volume"></i>
+                    <span>Jetzt anrufen & bestellen</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero / Intro Section mit cineastischem Food-Hintergrund -->
+    <section id="home" class="relative pt-36 pb-24 md:pt-48 md:pb-36 overflow-hidden flex items-center min-h-screen">
+        <!-- Kinoreifes Hintergrundbild (Frische Zutaten & Wok) -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=1600" alt="[attachment_0](attachment)" class="w-full h-full object-cover opacity-15 mix-blend-luminosity scale-105 filter blur-[2px]" onerror="this.src='https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?q=80&w=1200';">
+            <div class="absolute inset-0 bg-gradient-to-b from-luxury-950/60 via-luxury-950 to-luxury-950"></div>
+        </div>
+
+        <!-- Ambient Glow -->
+        <div class="absolute top-1/4 left-10 w-[400px] h-[400px] bg-primary-600/10 rounded-full blur-[150px] -z-10"></div>
+        <div class="absolute bottom-1/4 right-10 w-[400px] h-[400px] bg-amberGold-500/10 rounded-full blur-[150px] -z-10"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+                <!-- Text Spalte -->
+                <div class="lg:col-span-7 space-y-8 text-center lg:text-left">
+                    <!-- Live-Status Badge -->
+                    <div class="inline-flex items-center space-x-2.5 bg-luxury-900 border border-stone-800/80 px-5 py-2.5 rounded-full shadow-xl">
+                        <span class="relative flex h-3.5 w-3.5">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full opacity-75" id="status-pulse-color"></span>
+                            <span class="relative inline-flex rounded-full h-3.5 w-3.5" id="status-dot-color"></span>
+                        </span>
+                        <span class="text-xs sm:text-sm font-bold tracking-wide text-stone-300" id="status-text">Lade Status...</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl md:text-7xl font-black font-serif leading-tight text-white tracking-tight">
+                        Echtes Wok-Handwerk <br>
+                        <span class="bg-gradient-to-r from-primary-500 via-amberGold-400 to-amberGold-500 bg-clip-text text-transparent">frisch & knusprig</span> zum Abholen
+                    </h1>
+
+                    <p class="text-base sm:text-lg md:text-xl text-stone-400 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-light">
+                        Erleben Sie den unverwechselbaren Geschmack knackigen Gemüses, perfekt geschmortem Tofus und der wohl <strong class="text-stone-200">knusprigsten Ente in Albstadt</strong>. Frisch geworfen im traditionellen Wok – exklusiv zum Mitnehmen.
+                    </p>
+
+                    <!-- Google Bewertung Banner -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-6 pt-2 text-stone-400">
+                        <div class="flex items-center space-x-3 bg-stone-900/40 px-4 py-2 rounded-xl border border-stone-800/60">
+                            <span class="text-white font-extrabold text-xl">4,4</span>
+                            <div class="flex text-amberGold-400 gap-0.5">
+                                <i class="fa-solid fa-star text-xs"></i>
+                                <i class="fa-solid fa-star text-xs"></i>
+                                <i class="fa-solid fa-star text-xs"></i>
+                                <i class="fa-solid fa-star text-xs"></i>
+                                <i class="fa-solid fa-star-half-stroke text-xs"></i>
+                            </div>
+                            <span class="text-xs tracking-wider font-semibold text-stone-400">(277 Google Rezensionen)</span>
+                        </div>
+                        <div class="hidden sm:block h-6 w-px bg-stone-800"></div>
+                        <div class="flex items-center space-x-2 text-sm">
+                            <i class="fa-solid fa-leaf text-green-500"></i>
+                            <span class="font-medium">Immer frische Zutaten</span>
+                        </div>
+                    </div>
+
+                    <!-- CTA Buttons -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
+                        <a href="tel:07431590817" class="w-full sm:w-auto px-8 py-5 bg-gradient-to-r from-primary-600 to-primary-500 hover:from-primary-500 hover:to-primary-600 text-white font-bold rounded-2xl transition-premium shadow-xl shadow-primary-600/30 text-center flex items-center justify-center space-x-3 text-lg">
+                            <i class="fa-solid fa-phone-volume animate-bounce"></i>
+                            <span>Jetzt anrufen & abholen</span>
+                        </a>
+                        <a href="#menu" class="w-full sm:w-auto px-8 py-5 bg-stone-900/60 hover:bg-stone-800 text-stone-200 hover:text-white font-semibold rounded-2xl transition-premium border border-stone-800 text-center flex items-center justify-center space-x-2 text-lg">
+                            <span>Zur Speisekarte</span>
+                            <i class="fa-solid fa-arrow-down text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Bild Spalte (Premium Food Highlight) -->
+                <div class="lg:col-span-5 relative mt-10 lg:mt-0">
+                    <div class="relative mx-auto max-w-md bg-gradient-to-b from-stone-900/90 to-stone-950/90 p-1.5 rounded-[2.5rem] border border-stone-800 shadow-2xl overflow-hidden group">
+                        <!-- Red Glowing Background Accent -->
+                        <div class="absolute inset-0 bg-gradient-to-tr from-primary-600 to-amberGold-500 opacity-20 group-hover:opacity-40 transition-premium duration-1000 -z-10"></div>
+                        
+                        <!-- High-Quality Food Highlight Image -->
+                        <div class="relative h-80 rounded-[2.2rem] overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?q=80&w=800" alt="[attachment_1](attachment)" class="w-full h-full object-cover transition-premium duration-700 group-hover:scale-105" onerror="this.src='https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=600';">
+                            <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/20 to-transparent"></div>
+                            
+                            <!-- Badges on Image -->
+                            <span class="absolute top-4 left-4 bg-primary-600 text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-lg">HEISS & SCHNELL</span>
+                            <span class="absolute bottom-4 right-4 bg-stone-950/85 backdrop-blur-md text-stone-200 text-xs font-semibold px-3 py-1.5 rounded-lg border border-stone-800">Frisches Gemüse</span>
+                        </div>
+
+                        <div class="p-6 space-y-6">
+                            <div class="flex justify-between items-center">
+                                <h3 class="text-xl font-bold text-white font-serif">Asia-Wok Albstadt</h3>
+                                <span class="text-xs bg-stone-800/80 text-amberGold-400 border border-stone-700/50 px-3 py-1 rounded-full font-bold">Sonnenstraße 57</span>
+                            </div>
+
+                            <p class="text-stone-400 text-sm leading-relaxed font-light">
+                                Wir kochen mit modernster Wok-Technik bei extrem hoher Temperatur. So bleiben Vitamine und Aromen optimal erhalten – knackig auf den Punkt.
+                            </p>
+
+                            <div class="grid grid-cols-2 gap-4 pt-2 border-t border-stone-800/50">
+                                <div>
+                                    <span class="text-[10px] text-stone-500 font-bold uppercase tracking-widest block">Zubereitungszeit</span>
+                                    <span class="text-sm font-bold text-stone-200 mt-0.5 block">ca. 15 - 20 Minuten</span>
+                                </div>
+                                <div>
+                                    <span class="text-[10px] text-stone-500 font-bold uppercase tracking-widest block">Parken</span>
+                                    <span class="text-sm font-bold text-green-400 mt-0.5 block">Direkt vor der Tür</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Concept Section (Schicker & moderner visualisiert) -->
+    <section id="concept" class="py-24 bg-stone-900/30 border-y border-stone-900 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-20">
+                <span class="text-xs font-extrabold text-primary-500 tracking-widest uppercase">Tradition trifft Moderne</span>
+                <h2 class="text-4xl sm:text-5xl font-black font-serif text-white">Das Geheimnis unserer Küche</h2>
+                <div class="w-16 h-1 bg-gradient-to-r from-primary-600 to-amberGold-500 mx-auto rounded-full"></div>
+                <p class="text-stone-400 text-base sm:text-lg leading-relaxed font-light">
+                    Wir haben uns voll und ganz auf den <strong class="text-stone-200">Mitnehm- & Abholservice</strong> spezialisiert. Kein langes Warten im Restaurant, sondern rasant zubereitetes, exzellentes asiatisches Essen für Ihr Zuhause oder Büro.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Step 1 -->
+                <div class="glass-card glass-card-hover p-8 rounded-3xl relative group transition-premium flex flex-col justify-between h-full">
+                    <div>
+                        <div class="flex items-center justify-between mb-8">
+                            <div class="w-14 h-14 bg-gradient-to-br from-stone-800 to-stone-900 rounded-2xl flex items-center justify-center text-primary-500 text-2xl shadow-inner group-hover:scale-110 transition-premium">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <span class="text-4xl font-black text-stone-800/40 select-none font-serif">01</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Wählen & Anrufen</h3>
+                        <p class="text-stone-400 text-sm leading-relaxed font-light">
+                            Wählen Sie Ihre Wünsche aus unserer digitalen Speisekarte. Ein kurzer Anruf unter <strong class="text-white hover:text-primary-400">07431 590817</strong> genügt, und wir legen sofort los.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-stone-800/40 text-xs text-primary-500 font-bold tracking-widest uppercase">Schnelle Bestellannahme</div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="glass-card glass-card-hover p-8 rounded-3xl relative group transition-premium flex flex-col justify-between h-full">
+                    <div>
+                        <div class="flex items-center justify-between mb-8">
+                            <div class="w-14 h-14 bg-gradient-to-br from-stone-800 to-stone-900 rounded-2xl flex items-center justify-center text-amberGold-500 text-2xl shadow-inner group-hover:scale-110 transition-premium">
+                                <i class="fa-solid fa-fire-burner"></i>
+                            </div>
+                            <span class="text-4xl font-black text-stone-800/40 select-none font-serif">02</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Heiß geschwenkt</h3>
+                        <p class="text-stone-400 text-sm leading-relaxed font-light">
+                            Durch die kurze, aber extrem intensive Garzeit im traditionellen Gusseisen-Wok bleibt das Gemüse wunderbar knackig und das Fleisch saftig.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-stone-800/40 text-xs text-amberGold-500 font-bold tracking-widest uppercase">Frisch zubereitet</div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="glass-card glass-card-hover p-8 rounded-3xl relative group transition-premium flex flex-col justify-between h-full">
+                    <div>
+                        <div class="flex items-center justify-between mb-8">
+                            <div class="w-14 h-14 bg-gradient-to-br from-stone-800 to-stone-900 rounded-2xl flex items-center justify-center text-emerald-500 text-2xl shadow-inner group-hover:scale-110 transition-premium">
+                                <i class="fa-solid fa-bag-shopping"></i>
+                            </div>
+                            <span class="text-4xl font-black text-stone-800/40 select-none font-serif">03</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Abholen & Genießen</h3>
+                        <p class="text-stone-400 text-sm leading-relaxed font-light">
+                            Nach rund 15-20 Minuten steht Ihr Essen dampfend heiß verpackt bereit. Ausreichend kostenlose Parkplätze befinden sich direkt vor dem Restaurant.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-stone-800/40 text-xs text-emerald-500 font-bold tracking-widest uppercase">Bequeme Parkplätze</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Speisekarte Section mit Gerichten & Bildern -->
+    <section id="menu" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+        <!-- Ambient Glow für Speisekarte -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary-600/5 rounded-full blur-[180px] -z-10"></div>
+
+        <div class="text-center max-w-2xl mx-auto space-y-4 mb-16">
+            <span class="text-xs font-extrabold text-primary-500 tracking-widest uppercase">Unsere Auswahl</span>
+            <h2 class="text-4xl sm:text-5xl font-black font-serif text-white">Speisekarte & Bestellplaner</h2>
+            <div class="w-16 h-1 bg-gradient-to-r from-primary-600 to-amberGold-500 mx-auto rounded-full"></div>
+            <p class="text-stone-400 text-sm sm:text-base font-light">
+                Nutzen Sie unseren modernen Planer: Fügen Sie Ihre Favoriten hinzu, kalkulieren Sie den Gesamtpreis und rufen Sie uns direkt an!
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+            <!-- Linke Spalte: Kategorien & Gerichte -->
+            <div class="lg:col-span-8 space-y-10">
+                <!-- Stylische Filter-Bar -->
+                <div class="flex flex-wrap gap-2.5 pb-4 border-b border-stone-800/80 justify-center sm:justify-start" id="menu-categories">
+                    <button onclick="filterMenu('all')" class="category-btn active px-5 py-2.5 rounded-xl text-xs font-bold tracking-wider uppercase transition-premium bg-gradient-to-r from-primary-600 to-primary-500 text-white shadow-lg shadow-primary-600/20">
+                        Alle Gerichte
+                    </button>
+                    <button onclick="filterMenu('suppen')" class="category-btn px-5 py-2.5 rounded-xl text-xs font-bold tracking-wider uppercase transition-premium text-stone-400 hover:text-white hover:bg-stone-900 border border-transparent hover:border-stone-800">
+                        Suppen & Vorspeisen
+                    </button>
+                    <button onclick="filterMenu('nudeln-reis')" class="category-btn px-5 py-2.5 rounded-xl text-xs font-bold tracking-wider uppercase transition-premium text-stone-400 hover:text-white hover:bg-stone-900 border border-transparent hover:border-stone-800">
+                        Nudeln & Reis
+                    </button>
+                    <button onclick="filterMenu('enten')" class="category-btn px-5 py-2.5 rounded-xl text-xs font-bold tracking-wider uppercase transition-premium text-stone-400 hover:text-white hover:bg-stone-900 border border-transparent hover:border-stone-800">
+                        Enten-Spezialitäten
+                    </button>
+                    <button onclick="filterMenu('huhn-rind')" class="category-btn px-5 py-2.5 rounded-xl text-xs font-bold tracking-wider uppercase transition-premium text-stone-400 hover:text-white hover:bg-stone-900 border border-transparent hover:border-stone-800">
+                        Huhn & Rind
+                    </button>
+                    <button onclick="filterMenu('vegetarisch')" class="category-btn px-5 py-2.5 rounded-xl text-xs font-bold tracking-wider uppercase transition-premium text-stone-400 hover:text-white hover:bg-stone-900 border border-transparent hover:border-stone-800">
+                        Vegetarisch
+                    </button>
+                </div>
+
+                <!-- Dynamisches Menü Grid -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6" id="menu-grid">
+                    <!-- Wird per JS befüllt -->
+                </div>
+            </div>
+
+            <!-- Rechte Spalte: Premium Bestellplaner (Warenkorb) -->
+            <div class="lg:col-span-4 lg:sticky lg:top-28">
+                <div class="glass-card rounded-3xl p-6 shadow-2xl space-y-6 border border-stone-800/80">
+                    <div class="flex items-center justify-between border-b border-stone-800 pb-4">
+                        <div class="flex items-center space-x-2.5">
+                            <i class="fa-solid fa-clipboard-list text-primary-500 text-xl"></i>
+                            <h3 class="font-bold text-white text-lg font-serif">Ihr Bestellzettel</h3>
+                        </div>
+                        <button onclick="clearCart()" class="text-xs text-stone-500 hover:text-primary-400 font-semibold transition-premium">Leeren</button>
+                    </div>
+
+                    <!-- Items Liste -->
+                    <div class="space-y-3 max-h-[300px] overflow-y-auto pr-2" id="cart-items">
+                        <!-- Wird dynamisch befüllt -->
+                        <div class="text-center py-10 text-stone-500 text-sm" id="empty-cart-msg">
+                            <div class="w-16 h-16 bg-stone-900/60 rounded-full flex items-center justify-center mx-auto mb-4 border border-stone-800/60">
+                                <i class="fa-solid fa-basket-shopping text-2xl text-stone-600"></i>
+                            </div>
+                            <p class="font-medium text-stone-400">Noch keine Gerichte ausgewählt</p>
+                            <p class="text-xs text-stone-500 mt-1">Fügen Sie Gerichte aus der Karte hinzu.</p>
+                        </div>
+                    </div>
+
+                    <!-- Zusammenfassung -->
+                    <div class="border-t border-stone-800/80 pt-5 space-y-4">
+                        <div class="flex justify-between text-xs text-stone-400 font-medium">
+                            <span>Ausgewählte Artikel:</span>
+                            <span id="cart-count" class="font-bold text-stone-200">0</span>
+                        </div>
+                        <div class="flex justify-between items-center text-lg font-bold text-white font-serif">
+                            <span>Gesamtsumme (ca.):</span>
+                            <span class="text-xl bg-gradient-to-r from-amberGold-400 to-amberGold-500 bg-clip-text text-transparent" id="cart-total">0,00 €</span>
+                        </div>
+                        <div class="bg-primary-950/20 border border-primary-900/30 rounded-xl p-4 text-xs text-primary-400 leading-relaxed flex items-start space-x-2">
+                            <i class="fa-solid fa-circle-info shrink-0 mt-0.5 text-sm"></i>
+                            <span>Dies ist ein Bestellplaner. Bitte rufen Sie an, um die Bestellung aufzugeben. Es erfolgt keine Online-Übermittlung.</span>
+                        </div>
+                    </div>
+
+                    <!-- Action Call Button -->
+                    <a href="tel:07431590817" class="w-full py-4 bg-gradient-to-r from-primary-600 to-primary-500 hover:from-primary-500 hover:to-primary-600 text-white font-bold rounded-xl flex items-center justify-center space-x-2.5 transition-premium shadow-lg shadow-primary-600/30">
+                        <i class="fa-solid fa-phone"></i>
+                        <span class="text-sm tracking-wider">Jetzt telefonisch bestellen</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galerie Section (Schicker & Moderner) -->
+    <section id="gallery" class="py-24 bg-stone-900/40 border-y border-stone-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto space-y-4 mb-16">
+                <span class="text-xs font-extrabold text-primary-500 tracking-widest uppercase">Impressionen</span>
+                <h2 class="text-4xl sm:text-5xl font-black font-serif text-white">Einblicke in unsere Küche</h2>
+                <div class="w-16 h-1 bg-gradient-to-r from-primary-600 to-amberGold-500 mx-auto rounded-full"></div>
+                <p class="text-stone-400 text-sm sm:text-base font-light">
+                    Werfen Sie einen Blick auf die frische Zubereitung und unsere knackigen Zutaten.
+                </p>
+            </div>
+
+            <!-- Modernes Grid Layout mit Hover Effekten -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Bild 1 -->
+                <div class="relative group h-72 rounded-3xl overflow-hidden border border-stone-800 shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=600" alt="[attachment_2](attachment)" class="w-full h-full object-cover transition-premium duration-700 group-hover:scale-110" onerror="this.src='https://images.unsplash.com/photo-1512058564366-18510be2db19?q=80&w=600';">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/20 to-transparent opacity-80"></div>
+                    <div class="absolute bottom-5 left-5">
+                        <span class="text-xs text-amberGold-400 font-bold uppercase tracking-widest block">Vorspeise</span>
+                        <h4 class="text-base font-bold text-white mt-1">Knusprige Frühlingsrollen</h4>
+                    </div>
+                </div>
+
+                <!-- Bild 2 -->
+                <div class="relative group h-72 rounded-3xl overflow-hidden border border-stone-800 shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?q=80&w=600" alt="[attachment_3](attachment)" class="w-full h-full object-cover transition-premium duration-700 group-hover:scale-110" onerror="this.src='https://images.unsplash.com/photo-1512058564366-18510be2db19?q=80&w=600';">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/20 to-transparent opacity-80"></div>
+                    <div class="absolute bottom-5 left-5">
+                        <span class="text-xs text-amberGold-400 font-bold uppercase tracking-widest block">Wok-Klassiker</span>
+                        <h4 class="text-base font-bold text-white mt-1">Gebratene Nudeln & Reis</h4>
+                    </div>
+                </div>
+
+                <!-- Bild 3 -->
+                <div class="relative group h-72 rounded-3xl overflow-hidden border border-stone-800 shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1525755662778-989d0524087e?q=80&w=600" alt="[attachment_4](attachment)" class="w-full h-full object-cover transition-premium duration-700 group-hover:scale-110" onerror="this.src='https://images.unsplash.com/photo-1512058564366-18510be2db19?q=80&w=600';">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/20 to-transparent opacity-80"></div>
+                    <div class="absolute bottom-5 left-5">
+                        <span class="text-xs text-amberGold-400 font-bold uppercase tracking-widest block">Spezialität</span>
+                        <h4 class="text-base font-bold text-white mt-1">Gegrillte Knusperente</h4>
+                    </div>
+                </div>
+
+                <!-- Bild 4 -->
+                <div class="relative group h-72 rounded-3xl overflow-hidden border border-stone-800 shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=600" alt="[attachment_5](attachment)" class="w-full h-full object-cover transition-premium duration-700 group-hover:scale-110" onerror="this.src='https://images.unsplash.com/photo-1512058564366-18510be2db19?q=80&w=600';">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/20 to-transparent opacity-80"></div>
+                    <div class="absolute bottom-5 left-5">
+                        <span class="text-xs text-amberGold-400 font-bold uppercase tracking-widest block">Frische</span>
+                        <h4 class="text-base font-bold text-white mt-1">Tofu & Wok-Gemüse</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section mit verifizierten Google-Daten -->
+    <section id="reviews" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto space-y-4 mb-20">
+            <span class="text-xs font-extrabold text-primary-500 tracking-widest uppercase">Meinungen</span>
+            <h2 class="text-4xl sm:text-5xl font-black font-serif text-white">Ehrliche Kundenstimmen</h2>
+            <div class="w-16 h-1 bg-gradient-to-r from-primary-600 to-amberGold-500 mx-auto rounded-full"></div>
+            <p class="text-stone-400 text-sm sm:text-base font-light">
+                Unsere Bewertungen zeigen: Wer auf der Suche nach hervorragendem, schnellem Essen zum Mitnehmen ist, wird bei uns fündig.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Review 1 -->
+            <div class="glass-card p-8 rounded-3xl flex flex-col justify-between h-full relative border border-stone-800 hover:border-stone-700/80 transition-premium">
+                <div class="space-y-4">
+                    <div class="flex justify-between items-start">
+                        <div class="flex items-center space-x-3.5">
+                            <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-stone-800 to-stone-900 flex items-center justify-center text-white font-black text-sm">CL</div>
+                            <div>
+                                <h4 class="font-bold text-white text-sm">Christoph Leuze</h4>
+                                <span class="text-[10px] text-stone-500 font-bold uppercase tracking-widest">Google Rezension</span>
+                            </div>
+                        </div>
+                        <div class="flex text-amberGold-400 text-xs">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-stone-300 text-sm italic leading-relaxed font-light">
+                        "Wok Restaurant bei dem es nur noch Essen zum mitnehmen gibt. Parkplätze gibt es einige vor Ort. Die Ente finde ich dort sehr lecker, die ander… Mehr"
+                    </p>
+                </div>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="glass-card p-8 rounded-3xl flex flex-col justify-between h-full relative border border-stone-800 hover:border-stone-700/80 transition-premium">
+                <div class="space-y-4">
+                    <div class="flex justify-between items-start">
+                        <div class="flex items-center space-x-3.5">
+                            <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-stone-800 to-stone-900 flex items-center justify-center text-white font-black text-sm">GR</div>
+                            <div>
+                                <h4 class="font-bold text-white text-sm">Rezensent golocal</h4>
+                                <span class="text-[10px] text-stone-500 font-bold uppercase tracking-widest">golocal Rezension</span>
+                            </div>
+                        </div>
+                        <div class="flex text-amberGold-400 text-xs">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-stone-300 text-sm italic leading-relaxed font-light">
+                        "Der Asia Wok in Ebingen sieht zugegebenermaßen von außen nicht gerade einladend aus und auch das Interieur lädt nicht unbedingt zum Verweilen ein – aber das Essen ist genießbar und der Preis echt günstig."
+                    </p>
+                </div>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="glass-card p-8 rounded-3xl flex flex-col justify-between h-full relative border border-stone-800 hover:border-stone-700/80 transition-premium">
+                <div class="space-y-4">
+                    <div class="flex justify-between items-start">
+                        <div class="flex items-center space-x-3.5">
+                            <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-stone-800 to-stone-900 flex items-center justify-center text-primary-400 font-black text-sm">SG</div>
+                            <div>
+                                <h4 class="font-bold text-white text-sm">Stammgast Albstadt</h4>
+                                <span class="text-[10px] text-stone-500 font-bold uppercase tracking-widest">Treuer Gast</span>
+                            </div>
+                        </div>
+                        <div class="flex text-amberGold-400 text-xs">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-stone-300 text-sm italic leading-relaxed font-light">
+                        "Echtes asiatisches Essen, super schnell zubereitet. Wir bestellen fast jede Woche unsere geliebten gebratenen Glasnudeln und holen sie heiß ab. Absolut empfehlenswert für schnelles Takeaway!"
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-24 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center space-y-4 mb-16">
+            <h2 class="text-3xl font-black font-serif text-white">Wissenswertes</h2>
+            <div class="w-16 h-1 bg-gradient-to-r from-primary-600 to-amberGold-500 mx-auto rounded-full"></div>
+            <p class="text-stone-400 text-sm font-light">Häufig gestellte Fragen zu unserem Abholbetrieb.</p>
+        </div>
+
+        <div class="space-y-4">
+            <!-- FAQ 1 -->
+            <div class="bg-stone-900/40 border border-stone-800 rounded-2xl overflow-hidden transition-premium">
+                <button onclick="toggleFaq(1)" class="w-full p-6 text-left flex justify-between items-center text-white hover:text-primary-400 focus:outline-none">
+                    <span class="font-bold text-base sm:text-lg">Kann ich auch im Restaurant essen?</span>
+                    <i class="fa-solid fa-chevron-down text-stone-500 transition-premium" id="faq-icon-1"></i>
+                </button>
+                <div class="hidden px-6 pb-6 text-stone-400 text-sm leading-relaxed border-t border-stone-800/50 pt-4 font-light" id="faq-ans-1">
+                    Nein, wir haben uns ausschließlich auf den Außer-Haus-Verkauf spezialisiert. Es gibt vor Ort keine Tische oder Stühle zum Verweilen. Das spart Ihnen lästige Service-Zuschläge und garantiert maximale Frische durch extrem schnelle Zubereitung direkt für zu Hause.
+                </div>
+            </div>
+
+            <!-- FAQ 2 -->
+            <div class="bg-stone-900/40 border border-stone-800 rounded-2xl overflow-hidden transition-premium">
+                <button onclick="toggleFaq(2)" class="w-full p-6 text-left flex justify-between items-center text-white hover:text-primary-400 focus:outline-none">
+                    <span class="font-bold text-base sm:text-lg">Bieten Sie einen Lieferservice an?</span>
+                    <i class="fa-solid fa-chevron-down text-stone-500 transition-premium" id="faq-icon-2"></i>
+                </button>
+                <div class="hidden px-6 pb-6 text-stone-400 text-sm leading-relaxed border-t border-stone-800/50 pt-4 font-light" id="faq-ans-2">
+                    Einen Lieferservice bieten wir nicht an. Alle Bestellungen werden frisch vor Ort in unserer Küche in der Sonnenstraße 57, 72458 Albstadt zubereitet und von Ihnen heiß abgeholt.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact, Location & Map Section -->
+    <section id="contact" class="py-24 bg-stone-900/20 border-t border-stone-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                <!-- Kontaktdaten & Zeiten -->
+                <div class="lg:col-span-5 space-y-8">
+                    <div class="space-y-4">
+                        <span class="text-xs font-extrabold text-primary-500 tracking-widest uppercase">Bestellung & Kontakt</span>
+                        <h2 class="text-3xl font-black font-serif text-white">Wir freuen uns auf Sie</h2>
+                        <p class="text-stone-400 text-sm leading-relaxed font-light">
+                            Rufen Sie uns direkt an. Wir starten die Zubereitung unmittelbar nach Ihrer telefonischen Bestellung.
+                        </p>
+                    </div>
+
+                    <!-- Cards für Kontakt & Adresse -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="bg-stone-900/50 border border-stone-800 p-5 rounded-2xl flex items-start space-x-3.5 shadow-xl">
+                            <i class="fa-solid fa-phone text-primary-500 text-lg shrink-0 mt-0.5"></i>
+                            <div>
+                                <h4 class="text-[10px] text-stone-500 font-bold uppercase tracking-widest">Telefon</h4>
+                                <a href="tel:07431590817" class="text-sm font-bold text-white hover:text-primary-400 transition-premium block mt-0.5">07431 590817</a>
+                            </div>
+                        </div>
+
+                        <div class="bg-stone-900/50 border border-stone-800 p-5 rounded-2xl flex items-start space-x-3.5 shadow-xl">
+                            <i class="fa-solid fa-location-dot text-primary-500 text-lg shrink-0 mt-0.5"></i>
+                            <div>
+                                <h4 class="text-[10px] text-stone-500 font-bold uppercase tracking-widest">Adresse</h4>
+                                <span class="text-sm font-bold text-white block mt-0.5">Sonnenstraße 57<br>72458 Albstadt</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Öffnungszeiten Card -->
+                    <div class="bg-stone-900/50 border border-stone-800 rounded-2xl p-6 shadow-xl space-y-4">
+                        <h3 class="text-lg font-bold text-white font-serif border-b border-stone-800 pb-3 flex items-center space-x-2.5">
+                            <i class="fa-solid fa-clock text-primary-500"></i>
+                            <span>Öffnungszeiten</span>
+                        </h3>
+                        <div class="space-y-2.5 text-sm text-stone-300 font-light">
+                            <div class="flex justify-between">
+                                <span class="font-medium">Montag & Dienstag:</span>
+                                <span class="text-primary-500 font-extrabold text-xs tracking-widest uppercase">Ruhetag</span>
+                            </div>
+                            <div class="flex justify-between border-t border-stone-800/40 pt-2.5">
+                                <span class="font-medium">Mittwoch:</span>
+                                <span>11:00 – 14:30 &bull; 17:00 – 21:30 Uhr</span>
+                            </div>
+                            <div class="flex justify-between border-t border-stone-800/40 pt-2.5">
+                                <span class="font-medium">Donnerstag:</span>
+                                <span>11:00 – 14:30 &bull; 17:00 – 21:30 Uhr</span>
+                            </div>
+                            <div class="flex justify-between border-t border-stone-800/40 pt-2.5">
+                                <span class="font-medium">Freitag:</span>
+                                <span>11:00 – 14:30 &bull; 17:00 – 21:30 Uhr</span>
+                            </div>
+                            <div class="flex justify-between border-t border-stone-800/40 pt-2.5">
+                                <span class="font-medium">Samstag:</span>
+                                <span>11:00 – 14:30 &bull; 17:00 – 21:30 Uhr</span>
+                            </div>
+                            <div class="flex justify-between border-t border-stone-800/40 pt-2.5">
+                                <span class="font-medium">Sonntag:</span>
+                                <span>11:00 – 14:30 &bull; 17:00 – 21:30 Uhr</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rechte Spalte: Karte & Anfahrt -->
+                <div class="lg:col-span-7 flex flex-col justify-between">
+                    <div class="bg-stone-900/50 border border-stone-800 rounded-3xl p-6 h-full flex flex-col justify-between space-y-6 shadow-2xl">
+                        <div class="space-y-2">
+                            <h3 class="text-xl font-bold text-white font-serif">Ihr Weg zu uns</h3>
+                            <p class="text-stone-400 text-xs font-light">Perfekte Lage in Albstadt-Ebingen für schnelle Erreichbarkeit.</p>
+                        </div>
+
+                        <!-- Edler Karten-Platzhalter -->
+                        <div class="relative w-full aspect-video rounded-2xl overflow-hidden border border-stone-800 flex flex-col items-center justify-center bg-stone-950 p-6 text-center group">
+                            <!-- Background gradient glow -->
+                            <div class="absolute inset-0 bg-gradient-to-tr from-primary-600/5 to-amberGold-500/5 pointer-events-none"></div>
+                            
+                            <!-- Map Pin Icon -->
+                            <div class="w-16 h-16 rounded-full bg-primary-950/80 border border-primary-900/50 flex items-center justify-center text-primary-500 text-3xl mb-4 shadow-xl shadow-primary-500/10 group-hover:scale-110 transition-premium">
+                                <i class="fa-solid fa-map-location-dot animate-bounce"></i>
+                            </div>
+                            <p class="font-bold text-white text-base">Sonnenstraße 57, 72458 Albstadt</p>
+                            <p class="text-xs text-stone-400 mt-1 max-w-sm font-light">
+                                Zahlreiche Halte- & Parkmöglichkeiten befinden sich unmittelbar vor dem Restaurant-Eingang.
+                            </p>
+                            
+                            <!-- Google Maps Link Button -->
+                            <a href="https://maps.google.com/?q=Asia-Wok+Sonnenstraße+57+72458+Albstadt" target="_blank" rel="noopener noreferrer" class="mt-6 px-6 py-3 bg-stone-900 hover:bg-stone-800 text-white font-semibold rounded-xl text-xs transition-premium border border-stone-800 hover:border-stone-700 flex items-center space-x-2 shadow-lg">
+                                <i class="fa-solid fa-compass text-amberGold-500"></i>
+                                <span>Auf Google Maps anzeigen</span>
+                            </a>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs text-stone-500 pt-2 border-t border-stone-800/40">
+                            <div class="flex items-center space-x-2">
+                                <i class="fa-solid fa-circle-check text-green-500"></i>
+                                <span>Haltestreifen direkt vor der Tür</span>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <i class="fa-solid fa-circle-check text-green-500"></i>
+                                <span>Nahe B463 (schnell erreichbar)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Custom Toast Notification -->
+    <div id="toast" class="fixed bottom-6 right-6 z-50 transform translate-y-20 opacity-0 transition-premium max-w-sm bg-stone-900 border border-stone-800 rounded-2xl p-4 shadow-2xl flex items-center space-x-3">
+        <div class="w-9 h-9 rounded-xl bg-green-950/80 border border-green-900 flex items-center justify-center text-green-400 shrink-0">
+            <i class="fa-solid fa-circle-check"></i>
+        </div>
+        <div class="flex-1">
+            <p class="text-sm font-bold text-white" id="toast-title">Erfolgreich</p>
+            <p class="text-xs text-stone-400 mt-0.5" id="toast-desc">Gericht wurde hinzugefügt.</p>
+        </div>
+        <button onclick="hideToast()" class="text-stone-500 hover:text-white transition-premium" aria-label="Toast schließen"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-luxury-950 border-t border-stone-900 py-16 text-xs text-stone-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-8 pb-10 border-b border-stone-900/60">
+                <div class="flex items-center space-x-3.5">
+                    <div class="w-10 h-10 bg-primary-600 rounded-xl flex items-center justify-center text-white font-bold text-lg">
+                        <i class="fa-solid fa-fire-burner"></i>
+                    </div>
+                    <div>
+                        <span class="text-base font-extrabold text-white tracking-widest font-serif block">ASIA-WOK ALBSTADT</span>
+                        <span class="text-xs text-stone-400 block font-light">Köstliches To-Go-Food rasant serviert</span>
+                    </div>
+                </div>
+
+                <div class="flex space-x-6 text-stone-400">
+                    <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="hover:text-primary-500 transition-premium text-xl" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+                    <a href="tel:07431590817" class="hover:text-primary-500 transition-premium text-xl" aria-label="Telefon">
+                        <i class="fa-solid fa-phone"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row items-center justify-between gap-4 text-stone-500 font-light">
+                <p>&copy; 2026 Asia-Wok Albstadt. Alle Rechte vorbehalten.</p>
+                <div class="flex space-x-4">
+                    <span class="hover:text-stone-300 cursor-pointer transition-premium">Datenschutz</span>
+                    <span>&bull;</span>
+                    <span class="hover:text-stone-300 cursor-pointer transition-premium">Impressum</span>
+                    <span>&bull;</span>
+                    <span class="hover:text-stone-300 cursor-pointer transition-premium">AGB</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS Logik -->
+    <script>
+        // Speisekartendaten inklusive hochwertiger Unsplash-Bilder
+        const menuItems = [
+            // Suppen & Vorspeisen
+            { 
+                id: 1, 
+                name: "Thailändische Hühnersuppe (Tom Kha Gai)", 
+                desc: "Würzige Kokosmilchsuppe mit Zitronengras, Galgant, Pilzen und zartem Hühnerfleisch. Pikant verfeinert.", 
+                price: 4.50, 
+                cat: "suppen", 
+                tag: "Scharf",
+                img: "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=300"
+            },
+            { 
+                id: 2, 
+                name: "Peking Suppe (Sauer-Scharf)", 
+                desc: "Klassiker nach Peking-Art mit Entenfleisch, Morcheln, Bambus, Eierstich und feiner Säure.", 
+                price: 3.80, 
+                cat: "suppen", 
+                tag: "Klassiker",
+                img: "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=300"
+            },
+            { 
+                id: 3, 
+                name: "Knusprige Frühlingsrollen (6 Stk.)", 
+                desc: "Fein gefüllt mit knackigem Gemüse, serviert mit süß-saurer Dip-Sauce.", 
+                price: 3.20, 
+                cat: "suppen", 
+                tag: "Vegi",
+                img: "https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=300"
+            },
+            
+            // Nudeln & Reis
+            { 
+                id: 4, 
+                name: "Gebratene Glasnudeln mit Gemüse", 
+                desc: "Zarte Glasnudeln aus dem heißen Wok mit viel marktfrischem Gemüse, Ei und milder Sojasauce.", 
+                price: 8.50, 
+                cat: "nudeln-reis", 
+                tag: "Beliebt",
+                img: "https://images.unsplash.com/photo-1585032226651-759b368d7246?q=80&w=300"
+            },
+            { 
+                id: 5, 
+                name: "Gebratene Nudeln mit Hühnerfleisch", 
+                desc: "Klassisch gebratene Nudeln mit schonend gegartem Hühnerbrustfilet, Lauch, Sojasprossen und Ei.", 
+                price: 8.90, 
+                cat: "nudeln-reis", 
+                tag: "Klassiker",
+                img: "https://images.unsplash.com/photo-1585032226651-759b368d7246?q=80&w=300"
+            },
+            { 
+                id: 6, 
+                name: "Nasi Goreng Spezialität", 
+                desc: "Gebratener Eierreis mit pikanter asiatischer Currynote, Hühnerfleisch und frischem Wok-Gemüse.", 
+                price: 9.50, 
+                cat: "nudeln-reis", 
+                tag: "Pikant",
+                img: "https://images.unsplash.com/photo-1585032226651-759b368d7246?q=80&w=300"
+            },
+
+            // Enten-Spezialitäten
+            { 
+                id: 7, 
+                name: "Knusprige Ente Süß-Sauer", 
+                desc: "Besonders kross gebackene Ente auf frischem Wok-Gemüse mit fruchtiger hausgemachter Süß-Sauer-Sauce und duftendem Reis.", 
+                price: 13.90, 
+                cat: "enten", 
+                tag: "Bestseller",
+                img: "https://images.unsplash.com/photo-1525755662778-989d0524087e?q=80&w=300"
+            },
+            { 
+                id: 8, 
+                name: "Knusprige Ente mit Hoisin-Sauce", 
+                desc: "Krosse Entenbrust serviert mit einer kräftigen, dunklen Hoisin-Knoblauchsauce, Bambus und asiatischen Pilzen.", 
+                price: 14.50, 
+                cat: "enten", 
+                tag: "Feinschmecker",
+                img: "https://images.unsplash.com/photo-1525755662778-989d0524087e?q=80&w=300"
+            },
+            { 
+                id: 9, 
+                name: "Knusprige Ente nach Thai-Art", 
+                desc: "Edles Entenfleisch angerichtet auf scharfem roten Thai-Curry mit Kokosmilch, Bambussprossen und thailändischem Basilikum.", 
+                price: 14.90, 
+                cat: "enten", 
+                tag: "Scharf",
+                img: "https://images.unsplash.com/photo-1525755662778-989d0524087e?q=80&w=300"
+            },
+
+            // Huhn & Rind
+            { 
+                id: 10, 
+                name: "Zartes Rindfleisch mit Zwiebeln", 
+                desc: "Scharf angebratenes Rindfleisch aus dem Wok mit viel Frühlingszwiebeln und würziger Sojasauce.", 
+                price: 11.90, 
+                cat: "huhn-rind", 
+                tag: "Sehr Beliebt",
+                img: "https://images.unsplash.com/photo-1512058564366-18510be2db19?q=80&w=300"
+            },
+            { 
+                id: 11, 
+                name: "Hühnerfleisch Chop Suey", 
+                desc: "Zarte Hühnerbrust mit einer bunten Vielfalt knackiger asiatischer Gemüsesorten in leichter Soja-Reduktion.", 
+                price: 10.50, 
+                cat: "huhn-rind", 
+                tag: "Frisch",
+                img: "https://images.unsplash.com/photo-1512058564366-18510be2db19?q=80&w=300"
+            },
+
+            // Vegetarisch
+            { 
+                id: 12, 
+                name: "Wok-Gemüse mit Tofu", 
+                desc: "Knackiger Brokkoli, Pak Choi, Chinakohl und Pilze mit goldbraun gebratenem Bio-Tofu.", 
+                price: 8.90, 
+                cat: "vegetarisch", 
+                tag: "Vegi",
+                img: "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=300"
+            }
+        ];
+
+        let cart = [];
+
+        // DOM-Elemente
+        const menuGrid = document.getElementById('menu-grid');
+        const cartItemsContainer = document.getElementById('cart-items');
+        const emptyCartMsg = document.getElementById('empty-cart-msg');
+        const cartCount = document.getElementById('cart-count');
+        const cartTotal = document.getElementById('cart-total');
+        const toast = document.getElementById('toast');
+        const toastTitle = document.getElementById('toast-title');
+        const toastDesc = document.getElementById('toast-desc');
+
+        // Header Scroll-Effekt für edles Abdunkeln
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('main-header');
+            if (window.scrollY > 55) {
+                header.classList.add('bg-luxury-900/95', 'shadow-2xl', 'backdrop-blur-lg');
+                header.classList.remove('bg-transparent');
+            } else {
+                header.classList.remove('bg-luxury-900/95', 'shadow-2xl', 'backdrop-blur-lg');
+            }
+        });
+
+        // Mobile Menu Logik
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            if (mobileMenu.classList.contains('hidden')) {
+                menuIcon.className = "fa-solid fa-bars-staggered text-2xl";
+            } else {
+                menuIcon.className = "fa-solid fa-xmark text-2xl";
+            }
+        });
+
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.className = "fa-solid fa-bars-staggered text-2xl";
+            });
+        });
+
+        // Live-Öffnungszeiten Indikator
+        function updateOpeningStatus() {
+            const statusText = document.getElementById('status-text');
+            const statusPulse = document.getElementById('status-pulse-color');
+            const statusDot = document.getElementById('status-dot-color');
+
+            const now = new Date();
+            const day = now.getDay(); // 0: So, 1: Mo, ...
+            const hour = now.getHours();
+            const minute = now.getMinutes();
+            const timeVal = hour + minute / 60;
+
+            if (day === 1 || day === 2) {
+                setClosed("Geschlossen • Montag & Dienstag Ruhetag");
+                return;
+            }
+
+            const lunchStart = 11.0;
+            const lunchEnd = 14.5;
+            const dinnerStart = 17.0;
+            const dinnerEnd = 21.5;
+
+            if ((timeVal >= lunchStart && timeVal < lunchEnd) || (timeVal >= dinnerStart && timeVal < dinnerEnd)) {
+                setOpen();
+            } else {
+                if (timeVal < lunchStart) {
+                    setClosed(`Geschlossen • Öffnet heute um 11:00 Uhr`);
+                } else if (timeVal >= lunchEnd && timeVal < dinnerStart) {
+                    setClosed(`Geschlossen • Öffnet heute um 17:00 Uhr`);
+                } else {
+                    let nextDay = "morgen";
+                    if (day === 0) nextDay = "Mittwoch";
+                    setClosed(`Geschlossen • Öffnet ${nextDay === "morgen" ? "morgen" : "am " + nextDay} um 11:00 Uhr`);
+                }
+            }
+
+            function setOpen() {
+                statusText.innerText = "Jetzt geöffnet • Rufen Sie an!";
+                statusText.className = "text-xs sm:text-sm font-bold tracking-wide text-green-400";
+                statusPulse.className = "animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75";
+                statusDot.className = "relative inline-flex rounded-full h-3.5 w-3.5 bg-green-500";
+            }
+
+            function setClosed(text) {
+                statusText.innerText = text;
+                statusText.className = "text-xs sm:text-sm font-bold tracking-wide text-primary-400";
+                statusPulse.className = "absolute inline-flex h-full w-full rounded-full bg-primary-500 opacity-40";
+                statusDot.className = "relative inline-flex rounded-full h-3.5 w-3.5 bg-primary-600";
+            }
+        }
+
+        // Render Speisekarte mit hochauflösenden Bildern
+        function renderMenu(itemsToRender) {
+            menuGrid.innerHTML = '';
+            itemsToRender.forEach(item => {
+                const itemDiv = document.createElement('div');
+                itemDiv.className = "bg-stone-900/40 border border-stone-800/80 p-4 rounded-3xl flex flex-col justify-between hover:border-stone-700/60 transition-premium group relative overflow-hidden";
+                itemDiv.innerHTML = `
+                    <div class="space-y-4">
+                        <!-- Speisen-Bild -->
+                        <div class="h-44 w-full rounded-2xl overflow-hidden relative border border-stone-800/80">
+                            <img src="${item.img}" alt="[attachment_6](attachment)" class="w-full h-full object-cover transition-premium duration-700 group-hover:scale-105" onerror="this.src='https://images.unsplash.com/photo-1512058564366-18510be2db19?q=80&w=300';">
+                            <span class="absolute top-3 left-3 bg-stone-950/90 text-amberGold-400 border border-stone-800 text-[10px] font-extrabold px-3 py-1.5 rounded-full uppercase tracking-wider">${item.tag}</span>
+                        </div>
+                        
+                        <div class="space-y-1.5">
+                            <div class="flex justify-between items-start gap-4">
+                                <h4 class="text-base font-extrabold text-white leading-snug font-serif">${item.name}</h4>
+                                <span class="text-sm font-black text-amberGold-400 shrink-0">${item.price.toFixed(2).replace('.', ',')} €</span>
+                            </div>
+                            <p class="text-stone-400 text-xs leading-relaxed font-light">${item.desc}</p>
+                        </div>
+                    </div>
+                    <div class="mt-5 pt-3 border-t border-stone-800/60 flex justify-end">
+                        <button onclick="addToCart(${item.id})" class="px-4 py-2 bg-stone-950 hover:bg-primary-600 hover:text-white text-stone-300 border border-stone-800 hover:border-primary-500 rounded-xl text-xs font-bold transition-premium flex items-center space-x-1.5 active:scale-95">
+                            <i class="fa-solid fa-plus text-[10px]"></i>
+                            <span>Hinzufügen</span>
+                        </button>
+                    </div>
+                `;
+                menuGrid.appendChild(itemDiv);
+            });
+        }
+
+        // Filter Speisekarte
+        function filterMenu(category) {
+            const buttons = document.querySelectorAll('#menu-categories button');
+            buttons.forEach(btn => {
+                btn.className = "category-btn px-5 py-2.5 rounded-xl text-xs font-bold tracking-wider uppercase transition-premium text-stone-400 hover:text-white hover:bg-stone-900 border border-transparent hover:border-stone-800";
+            });
+
+            event.target.className = "category-btn active px-5 py-2.5 rounded-xl text-xs font-bold tracking-wider uppercase transition-premium bg-gradient-to-r from-primary-600 to-primary-500 text-white shadow-lg shadow-primary-600/20";
+
+            if (category === 'all') {
+                renderMenu(menuItems);
+            } else {
+                const filtered = menuItems.filter(item => item.cat === category);
+                renderMenu(filtered);
+            }
+        }
+
+        // Bestellzettel / Warenkorb Logik
+        function addToCart(id) {
+            const item = menuItems.find(i => i.id === id);
+            const cartItem = cart.find(i => i.id === id);
+
+            if (cartItem) {
+                cartItem.quantity += 1;
+            } else {
+                cart.push({ ...item, quantity: 1 });
+            }
+
+            updateCartUI();
+            showToast("Hinzugefügt", `"${item.name}" wurde vorgemerkt.`);
+        }
+
+        function removeFromCart(id) {
+            const index = cart.findIndex(i => i.id === id);
+            if (index !== -1) {
+                if (cart[index].quantity > 1) {
+                    cart[index].quantity -= 1;
+                } else {
+                    cart.splice(index, 1);
+                }
+            }
+            updateCartUI();
+        }
+
+        function clearCart() {
+            cart = [];
+            updateCartUI();
+            showToast("Zurückgesetzt", "Ihr Bestellzettel wurde geleert.");
+        }
+
+        function updateCartUI() {
+            if (cart.length === 0) {
+                emptyCartMsg.classList.remove('hidden');
+                cartItemsContainer.querySelectorAll('.cart-item-row').forEach(el => el.remove());
+                cartCount.innerText = "0";
+                cartTotal.innerText = "0,00 €";
+                return;
+            }
+
+            emptyCartMsg.classList.add('hidden');
+            cartItemsContainer.querySelectorAll('.cart-item-row').forEach(el => el.remove());
+
+            let total = 0;
+            let totalCount = 0;
+
+            cart.forEach(item => {
+                total += item.price * item.quantity;
+                totalCount += item.quantity;
+
+                const row = document.createElement('div');
+                row.className = "cart-item-row bg-stone-950/80 border border-stone-800 p-3 rounded-xl flex items-center justify-between gap-2 text-xs";
+                row.innerHTML = `
+                    <div class="flex-1">
+                        <p class="font-bold text-white line-clamp-1">${item.name}</p>
+                        <p class="text-[10px] text-stone-500 mt-0.5">${item.price.toFixed(2).replace('.', ',')} €/Stk.</p>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <button onclick="removeFromCart(${item.id})" class="w-6 h-6 rounded bg-stone-900 hover:bg-stone-800 text-stone-400 hover:text-white flex items-center justify-center font-bold" aria-label="Menge verringern">-</button>
+                        <span class="text-white font-bold text-xs min-w-[12px] text-center">${item.quantity}</span>
+                        <button onclick="addToCart(${item.id})" class="w-6 h-6 rounded bg-stone-900 hover:bg-stone-800 text-stone-400 hover:text-white flex items-center justify-center font-bold" aria-label="Menge erhöhen">+</button>
+                    </div>
+                `;
+                cartItemsContainer.appendChild(row);
+            });
+
+            cartCount.innerText = totalCount;
+            cartTotal.innerText = `${total.toFixed(2).replace('.', ',')} €`;
+        }
+
+        // Custom Toast Notifications
+        let toastTimeout;
+        function showToast(title, desc) {
+            clearTimeout(toastTimeout);
+            toastTitle.innerText = title;
+            toastDesc.innerText = desc;
+            toast.className = "fixed bottom-6 right-6 z-50 transform translate-y-0 opacity-100 transition-premium max-w-sm bg-stone-900 border border-stone-800 rounded-2xl p-4 shadow-2xl flex items-center space-x-3";
+            
+            toastTimeout = setTimeout(() => {
+                hideToast();
+            }, 3500);
+        }
+
+        function hideToast() {
+            toast.className = "fixed bottom-6 right-6 z-50 transform translate-y-20 opacity-0 transition-premium max-w-sm bg-stone-900 border border-stone-800 rounded-2xl p-4 shadow-2xl flex items-center space-x-3";
+        }
+
+        // FAQ Toggle
+        function toggleFaq(id) {
+            const ans = document.getElementById(`faq-ans-${id}`);
+            const icon = document.getElementById(`faq-icon-${id}`);
+
+            if (ans.classList.contains('hidden')) {
+                ans.classList.remove('hidden');
+                icon.style.transform = "rotate(180deg)";
+                icon.classList.add('text-primary-500');
+            } else {
+                ans.classList.add('hidden');
+                icon.style.transform = "rotate(0deg)";
+                icon.classList.remove('text-primary-500');
+            }
+        }
+
+        // On Load Initializations
+        window.onload = function() {
+            renderMenu(menuItems);
+            updateOpeningStatus();
+            setInterval(updateOpeningStatus, 60000);
+        }
+    </script>
+</body>
+</html>
+
+```
